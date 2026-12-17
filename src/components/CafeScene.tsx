@@ -11,6 +11,10 @@ interface Props {
   onCounterTap: () => void;
 }
 
+function genAsset(name: string): string {
+  return `assets/generated/customers/${name}.png`;
+}
+
 function tableSprite(meta: SaveData): string {
   if (meta.upgrades.tableTier === 2) return 'table-round';
   return 'table-rect';
@@ -57,13 +61,19 @@ export default function CafeScene({ meta, run, onTableTap, onCounterTap }: Props
             className="table-wrap"
             style={{ left: `${pos.x}%`, top: `${pos.y}%`, zIndex: Math.round(pos.y) }}
           >
-            {cust && (
+            {(table.status === 'waiting' || table.status === 'eating') && cust && (
               <>
                 <div
                   className={`table-customer${patienceRatio < 0.3 && table.orderStatus === 'ordered' ? ' cust-impatient' : ''}${table.status === 'eating' ? ' cust-eating' : ''}`}
                 >
                   <img src={asset(cust.sprite)} alt={cust.name} draggable={false} />
                   {cust.vip && <img src={asset('icon-medal')} alt="VIP" className="vip-badge" draggable={false} />}
+                  {table.status === 'waiting' && table.orderStatus === 'ordered' && patienceRatio < 0.3 && (
+                    <img src={genAsset('face-angry')} alt="Impatient" className="cust-face-badge" draggable={false} />
+                  )}
+                  {table.status === 'eating' && (
+                    <img src={genAsset('face-happy')} alt="Happy" className="cust-face-badge cust-face-badge--happy" draggable={false} />
+                  )}
                 </div>
                 {table.status === 'waiting' && (
                   <div className={`order-bubble${isReady ? ' order-bubble--ready' : ''}`}>
@@ -125,6 +135,28 @@ export default function CafeScene({ meta, run, onTableTap, onCounterTap }: Props
               onClick={() => onTableTap(table.id)}
               aria-label={`Table ${table.id + 1}`}
             />
+          </div>
+        );
+      })}
+
+      {/* customer walkers (entering / leaving) — generated frames */}
+      {run.tables.map((table) => {
+        if ((table.status !== 'entering' && table.status !== 'leaving') || !table.customer) return null;
+        const pos = TABLE_POS[table.id];
+        const prog = table.phaseDur > 0 ? 1 - table.phaseT / table.phaseDur : 1;
+        const seatT = table.status === 'entering' ? prog : 1 - prog;
+        const door = { x: 7.5, y: 60 };
+        const seat = { x: pos.x - 3, y: pos.y - 4 };
+        const wx = door.x + (seat.x - door.x) * seatT;
+        const wy = door.y + (seat.y - door.y) * seatT;
+        const frame = Math.abs(Math.floor((table.phaseDur - table.phaseT) / 0.16)) % 2;
+        return (
+          <div
+            key={`walker-${table.id}`}
+            className="walker-wrap"
+            style={{ left: `${wx}%`, top: `${wy}%`, zIndex: Math.round(wy) + 45 }}
+          >
+            <img src={genAsset(`${table.customer.typeId}-walk${frame}`)} alt="" draggable={false} />
           </div>
         );
       })}

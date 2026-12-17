@@ -71,21 +71,15 @@ export default function TitleScreen({ meta, onStart, onChoose, onOpenPanel }: Pr
         <img src={asset('cust-reader')} alt="" className="title-cust" draggable={false} />
         <img src={asset('table-rect')} alt="" className="title-table-img" draggable={false} />
       </div>
-      <div className="title-table title-table--2">
-        <img src={asset('cust-student')} alt="" className="title-cust" draggable={false} />
-        <img src={asset('table-round')} alt="" className="title-table-img" draggable={false} />
-      </div>
       <div className="title-barista">
         <BaristaFigure customize={meta.customize} pose="tray" />
       </div>
 
       <div className="title-logo">
-        <img src={asset('icon-beans3')} alt="" className="title-logo-bean" draggable={false} />
         <div className="title-logo-text">
           <span className="title-logo-line1">BARISTA</span>
           <span className="title-logo-line2">DREAM</span>
         </div>
-        <img src={asset('icon-star-badge')} alt="" className="title-logo-star" draggable={false} />
         <div className="title-logo-sub">☕ COFFEE TABLE TYCOON ☕</div>
       </div>
 

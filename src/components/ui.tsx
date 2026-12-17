@@ -78,13 +78,15 @@ export function StarRating({ value, size = 34 }: { value: number; size?: number 
   return (
     <div className="star-rating" role="img" aria-label={`${value} stars`}>
       {[0, 1, 2].map((i) => (
-        <img
-          key={i}
-          src={asset('icon-star1')}
-          alt=""
-          style={{ width: size, height: size, filter: i < value ? 'none' : 'grayscale(1)', opacity: i < value ? 1 : 0.4 }}
-          draggable={false}
-        />
+        <svg key={i} width={size} height={size} viewBox="0 0 24 24" style={{ opacity: i < value ? 1 : 0.45 }}>
+          <polygon
+            points="12,2 14.9,8.6 22,9.3 16.6,13.8 18.2,21 12,17.2 5.8,21 7.4,13.8 2,9.3 9.1,8.6"
+            fill={i < value ? '#f2c14e' : '#cfc0a0'}
+            stroke={i < value ? '#b5761a' : '#a08b64'}
+            strokeWidth="1.4"
+            strokeLinejoin="round"
+          />
+        </svg>
       ))}
     </div>
   );

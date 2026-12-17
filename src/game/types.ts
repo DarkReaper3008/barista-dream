@@ -83,7 +83,7 @@ export interface CustomerType {
   trait: string;
 }
 
-export type TableStatus = 'free' | 'waiting' | 'eating' | 'dirty';
+export type TableStatus = 'free' | 'entering' | 'waiting' | 'eating' | 'leaving' | 'dirty';
 export type OrderStatus = 'none' | 'ordered' | 'ready';
 
 export interface CustomerRun {
@@ -104,6 +104,8 @@ export interface TableRun {
   orderStatus: OrderStatus;
   customer: CustomerRun | null;
   quality: number;
+  phaseT: number; // remaining seconds in entering/leaving phase
+  phaseDur: number;
   eatT: number;
   cleanT: number; // wipe progress seconds while cleaning
   readyAge: number;

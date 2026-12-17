@@ -289,14 +289,14 @@
   "file": "assets/extracted/drink-espresso.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.05,
-   0.688,
-   0.11,
-   0.828
+   0.042,
+   0.69,
+   0.112,
+   0.799
   ],
   "size": [
-   161,
-   167
+   185,
+   165
   ]
  },
  {
@@ -304,14 +304,14 @@
   "file": "assets/extracted/drink-latte.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.126,
+   0.122,
    0.688,
-   0.19,
-   0.828
+   0.196,
+   0.799
   ],
   "size": [
-   172,
-   211
+   195,
+   168
   ]
  },
  {
@@ -319,14 +319,14 @@
   "file": "assets/extracted/drink-iced-latte.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.2,
-   0.682,
-   0.254,
-   0.828
+   0.204,
+   0.666,
+   0.252,
+   0.799
   ],
   "size": [
-   134,
-   220
+   129,
+   202
   ]
  },
  {
@@ -334,14 +334,14 @@
   "file": "assets/extracted/drink-matcha.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.268,
-   0.69,
+   0.261,
+   0.688,
    0.334,
-   0.828
+   0.799
   ],
   "size": [
-   175,
-   166
+   193,
+   168
   ]
  },
  {
@@ -349,14 +349,14 @@
   "file": "assets/extracted/drink-iced-coffee.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.34,
-   0.682,
-   0.392,
-   0.828
+   0.342,
+   0.668,
+   0.388,
+   0.799
   ],
   "size": [
-   130,
-   220
+   123,
+   198
   ]
  },
  {
@@ -365,13 +365,13 @@
   "source": "02-asset-kit.png",
   "box": [
    0.038,
-   0.83,
-   0.152,
-   0.94
+   0.826,
+   0.122,
+   0.92
   ],
   "size": [
-   303,
-   150
+   220,
+   143
   ]
  },
  {
@@ -379,14 +379,14 @@
   "file": "assets/extracted/pastry-muffin.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.16,
-   0.832,
-   0.236,
-   0.938
+   0.126,
+   0.818,
+   0.209,
+   0.928
   ],
   "size": [
-   204,
-   147
+   221,
+   167
   ]
  },
  {
@@ -394,14 +394,14 @@
   "file": "assets/extracted/pastry-cinnamon.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.258,
-   0.83,
-   0.324,
-   0.938
+   0.214,
+   0.822,
+   0.3,
+   0.928
   ],
   "size": [
-   177,
-   150
+   228,
+   161
   ]
  },
  {
@@ -409,14 +409,14 @@
   "file": "assets/extracted/pastry-loaf.png",
   "source": "02-asset-kit.png",
   "box": [
-   0.34,
-   0.83,
-   0.4,
-   0.938
+   0.305,
+   0.817,
+   0.392,
+   0.928
   ],
   "size": [
-   139,
-   151
+   232,
+   168
   ]
  },
  {

@@ -49,16 +49,17 @@ CROPS = [
     ("02-asset-kit.png", "cup-mug", (0.864, 0.452, 0.904, 0.538), 256),
     ("02-asset-kit.png", "cup-takeaway", (0.914, 0.438, 0.954, 0.538), 256),
     # ---- 02 asset kit: beverages ----
-    ("02-asset-kit.png", "drink-espresso", (0.050, 0.688, 0.110, 0.828), 384),
-    ("02-asset-kit.png", "drink-latte", (0.126, 0.688, 0.190, 0.828), 384),
-    ("02-asset-kit.png", "drink-iced-latte", (0.200, 0.682, 0.254, 0.828), 384),
-    ("02-asset-kit.png", "drink-matcha", (0.268, 0.690, 0.334, 0.828), 384),
-    ("02-asset-kit.png", "drink-iced-coffee", (0.340, 0.682, 0.392, 0.828), 384),
+    # drink/pastry boxes measured by column-projection segmentation (exact plate bounds)
+    ("02-asset-kit.png", "drink-espresso", (0.042, 0.690, 0.112, 0.799), 384),
+    ("02-asset-kit.png", "drink-latte", (0.122, 0.688, 0.196, 0.799), 384),
+    ("02-asset-kit.png", "drink-iced-latte", (0.204, 0.666, 0.252, 0.799), 384),
+    ("02-asset-kit.png", "drink-matcha", (0.261, 0.688, 0.334, 0.799), 384),
+    ("02-asset-kit.png", "drink-iced-coffee", (0.342, 0.668, 0.388, 0.799), 384),
     # ---- 02 asset kit: pastries ----
-    ("02-asset-kit.png", "pastry-croissant", (0.038, 0.830, 0.152, 0.940), 512),
-    ("02-asset-kit.png", "pastry-muffin", (0.160, 0.832, 0.236, 0.938), 512),
-    ("02-asset-kit.png", "pastry-cinnamon", (0.258, 0.830, 0.324, 0.938), 512),
-    ("02-asset-kit.png", "pastry-loaf", (0.340, 0.830, 0.400, 0.938), 512),
+    ("02-asset-kit.png", "pastry-croissant", (0.038, 0.826, 0.122, 0.920), 512),
+    ("02-asset-kit.png", "pastry-muffin", (0.126, 0.818, 0.209, 0.928), 512),
+    ("02-asset-kit.png", "pastry-cinnamon", (0.214, 0.822, 0.300, 0.928), 512),
+    ("02-asset-kit.png", "pastry-loaf", (0.305, 0.817, 0.392, 0.928), 512),
     # ---- 02 asset kit: customers (busts) — measured on gridded panel crops ----
     ("02-asset-kit.png", "cust-barista", (0.435, 0.650, 0.495, 0.800), 384),
     ("02-asset-kit.png", "cust-student", (0.505, 0.650, 0.595, 0.802), 448),

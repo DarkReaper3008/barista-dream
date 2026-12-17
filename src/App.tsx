@@ -56,7 +56,7 @@ const NAMES: Record<string, string[]> = {
 };
 
 function emptyTable(id: number): TableRun {
-  return { id, status: 'free', orderStatus: 'none', customer: null, quality: 0, eatT: 0, cleanT: 0, readyAge: 0, cleanAge: 0 };
+  return { id, status: 'free', orderStatus: 'none', customer: null, quality: 0, phaseT: 0, phaseDur: 0, eatT: 0, cleanT: 0, readyAge: 0, cleanAge: 0 };
 }
 
 function makeRun(day: number, meta: SaveData): RunState {
@@ -113,7 +113,8 @@ function spawnCustomer(ns: ClientState): boolean {
   const pastry = pastries.length && Math.random() < 0.35 ? pick(pastries) : null;
   const premium = ns.meta.upgrades.syrups && (drink.id === 'latte' || drink.id === 'iced-latte') && Math.random() < 0.3;
   const patience = rand(type.patienceMin, type.patienceMax) * patienceMult(ns.meta) * (vip ? 0.85 : 1);
-  free.status = 'waiting';
+  free.status = 'entering';
+  free.phaseT = free.phaseDur = 1.15;
   free.orderStatus = 'ordered';
   free.quality = 0;
   free.readyAge = 0;
@@ -252,7 +253,22 @@ function advanceRun(ns: ClientState, dt: number, ev: Ev) {
   // table/customer simulation
   for (const table of run.tables) {
     const cust = table.customer;
-    if (table.status === 'waiting' && cust) {
+    if (table.status === 'entering') {
+      table.phaseT -= dt;
+      if (table.phaseT <= 0) {
+        table.phaseT = 0;
+        table.status = 'waiting';
+      }
+    } else if (table.status === 'leaving') {
+      table.phaseT -= dt;
+      if (table.phaseT <= 0) {
+        table.phaseT = 0;
+        table.status = 'dirty';
+        table.customer = null;
+        table.cleanAge = 0;
+        addFloater(run, table.id, 'Table to clean 🧽', 'info');
+      }
+    } else if (table.status === 'waiting' && cust) {
       const rate = table.orderStatus === 'ready' ? 0.55 : 1;
       cust.patience -= dt * rate;
       if (cust.patience <= 0) {
@@ -286,11 +302,9 @@ function advanceRun(ns: ClientState, dt: number, ev: Ev) {
     } else if (table.status === 'eating') {
       table.eatT -= dt;
       if (table.eatT <= 0) {
-        table.status = 'dirty';
-        table.customer = null;
+        table.status = 'leaving';
+        table.phaseT = table.phaseDur = 0.95;
         table.eatT = 0;
-        table.cleanAge = 0;
-        addFloater(run, table.id, 'Table to clean 🧽', 'info');
       }
     } else if (table.status === 'dirty') {
       const beingCleaned = run.barista.task?.kind === 'clean' && run.barista.task.tableId === table.id && run.barista.wiping;
@@ -391,6 +405,7 @@ function deriveHint(state: ClientState): string {
   if (run.barista.task?.kind === 'clean') return 'Wiping the table… spotless soon!';
   if (run.tables.some((t) => t.status === 'dirty')) return 'Tap a dirty table to clean it 🧽';
   if (run.timeLeft < 12) return 'Last orders — finish the day strong! ☕';
+  if (run.tables.some((t) => t.status === 'entering')) return 'A guest is arriving — get ready to brew!';
   if (run.tables.some((t) => t.status === 'eating')) return 'Customers are enjoying… more guests soon!';
   return 'Waiting for guests… Day ' + run.day + ' is open!';
 }
@@ -567,6 +582,8 @@ export default function App() {
       if (!run || run.over) return;
       const table = run.tables[id];
       if (!table) return;
+      if (table.status === 'entering') return 'Just taking a seat…';
+      if (table.status === 'leaving') return 'They are heading out — table needs a wipe soon.';
       if (table.status === 'waiting') {
         if (table.orderStatus === 'ready') {
           if (enqueue(ns, 'serve', id)) {
@@ -867,6 +884,12 @@ export default function App() {
         mutate((ns) => {
           ns.meta.coins += n;
           return `+${n} coins (debug)`;
+        }),
+      setPatience: (i: number, v: number) =>
+        mutate((ns) => {
+          const t = ns.run?.tables[i];
+          if (t?.customer) t.customer.patience = v;
+          return `Patience table ${i + 1} -> ${v} (debug)`;
         }),
       setPanel: (p: PanelId) =>
         mutate((ns) => {
