@@ -1,0 +1,767 @@
+[
+ {
+  "name": "table-rect",
+  "file": "assets/extracted/table-rect.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.042,
+   0.232,
+   0.178,
+   0.398
+  ],
+  "size": [
+   366,
+   251
+  ]
+ },
+ {
+  "name": "table-round",
+  "file": "assets/extracted/table-round.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.194,
+   0.232,
+   0.306,
+   0.398
+  ],
+  "size": [
+   268,
+   240
+  ]
+ },
+ {
+  "name": "counter-long",
+  "file": "assets/extracted/counter-long.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.308,
+   0.222,
+   0.478,
+   0.402
+  ],
+  "size": [
+   457,
+   262
+  ]
+ },
+ {
+  "name": "armchair-brown",
+  "file": "assets/extracted/armchair-brown.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.042,
+   0.408,
+   0.116,
+   0.548
+  ],
+  "size": [
+   198,
+   206
+  ]
+ },
+ {
+  "name": "armchair-cream",
+  "file": "assets/extracted/armchair-cream.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.118,
+   0.412,
+   0.188,
+   0.542
+  ],
+  "size": [
+   186,
+   197
+  ]
+ },
+ {
+  "name": "chairs-pair",
+  "file": "assets/extracted/chairs-pair.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.196,
+   0.402,
+   0.306,
+   0.548
+  ],
+  "size": [
+   278,
+   211
+  ]
+ },
+ {
+  "name": "stools-pair",
+  "file": "assets/extracted/stools-pair.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.308,
+   0.418,
+   0.372,
+   0.532
+  ],
+  "size": [
+   172,
+   172
+  ]
+ },
+ {
+  "name": "espresso-machine",
+  "file": "assets/extracted/espresso-machine.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.522,
+   0.23,
+   0.644,
+   0.422
+  ],
+  "size": [
+   326,
+   291
+  ]
+ },
+ {
+  "name": "grinder",
+  "file": "assets/extracted/grinder.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.65,
+   0.226,
+   0.714,
+   0.422
+  ],
+  "size": [
+   150,
+   296
+  ]
+ },
+ {
+  "name": "pitcher-pour",
+  "file": "assets/extracted/pitcher-pour.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.72,
+   0.236,
+   0.81,
+   0.418
+  ],
+  "size": [
+   238,
+   276
+  ]
+ },
+ {
+  "name": "pour-over",
+  "file": "assets/extracted/pour-over.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.842,
+   0.23,
+   0.902,
+   0.418
+  ],
+  "size": [
+   161,
+   258
+  ]
+ },
+ {
+  "name": "server-carafe",
+  "file": "assets/extracted/server-carafe.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.902,
+   0.288,
+   0.958,
+   0.418
+  ],
+  "size": [
+   149,
+   197
+  ]
+ },
+ {
+  "name": "kettle",
+  "file": "assets/extracted/kettle.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.522,
+   0.432,
+   0.6,
+   0.548
+  ],
+  "size": [
+   208,
+   146
+  ]
+ },
+ {
+  "name": "syrups",
+  "file": "assets/extracted/syrups.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.606,
+   0.428,
+   0.69,
+   0.548
+  ],
+  "size": [
+   216,
+   181
+  ]
+ },
+ {
+  "name": "knock-box",
+  "file": "assets/extracted/knock-box.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.7,
+   0.432,
+   0.764,
+   0.542
+  ],
+  "size": [
+   164,
+   156
+  ]
+ },
+ {
+  "name": "spice-jar",
+  "file": "assets/extracted/spice-jar.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.77,
+   0.442,
+   0.806,
+   0.538
+  ],
+  "size": [
+   91,
+   125
+  ]
+ },
+ {
+  "name": "cup-espresso",
+  "file": "assets/extracted/cup-espresso.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.814,
+   0.458,
+   0.86,
+   0.532
+  ],
+  "size": [
+   119,
+   77
+  ]
+ },
+ {
+  "name": "cup-mug",
+  "file": "assets/extracted/cup-mug.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.864,
+   0.452,
+   0.904,
+   0.538
+  ],
+  "size": [
+   107,
+   115
+  ]
+ },
+ {
+  "name": "cup-takeaway",
+  "file": "assets/extracted/cup-takeaway.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.914,
+   0.438,
+   0.954,
+   0.538
+  ],
+  "size": [
+   102,
+   146
+  ]
+ },
+ {
+  "name": "drink-espresso",
+  "file": "assets/extracted/drink-espresso.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.05,
+   0.688,
+   0.11,
+   0.828
+  ],
+  "size": [
+   161,
+   167
+  ]
+ },
+ {
+  "name": "drink-latte",
+  "file": "assets/extracted/drink-latte.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.126,
+   0.688,
+   0.19,
+   0.828
+  ],
+  "size": [
+   172,
+   211
+  ]
+ },
+ {
+  "name": "drink-iced-latte",
+  "file": "assets/extracted/drink-iced-latte.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.2,
+   0.682,
+   0.254,
+   0.828
+  ],
+  "size": [
+   134,
+   220
+  ]
+ },
+ {
+  "name": "drink-matcha",
+  "file": "assets/extracted/drink-matcha.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.268,
+   0.69,
+   0.334,
+   0.828
+  ],
+  "size": [
+   175,
+   166
+  ]
+ },
+ {
+  "name": "drink-iced-coffee",
+  "file": "assets/extracted/drink-iced-coffee.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.34,
+   0.682,
+   0.392,
+   0.828
+  ],
+  "size": [
+   130,
+   220
+  ]
+ },
+ {
+  "name": "pastry-croissant",
+  "file": "assets/extracted/pastry-croissant.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.038,
+   0.83,
+   0.152,
+   0.94
+  ],
+  "size": [
+   303,
+   150
+  ]
+ },
+ {
+  "name": "pastry-muffin",
+  "file": "assets/extracted/pastry-muffin.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.16,
+   0.832,
+   0.236,
+   0.938
+  ],
+  "size": [
+   204,
+   147
+  ]
+ },
+ {
+  "name": "pastry-cinnamon",
+  "file": "assets/extracted/pastry-cinnamon.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.258,
+   0.83,
+   0.324,
+   0.938
+  ],
+  "size": [
+   177,
+   150
+  ]
+ },
+ {
+  "name": "pastry-loaf",
+  "file": "assets/extracted/pastry-loaf.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.34,
+   0.83,
+   0.4,
+   0.938
+  ],
+  "size": [
+   139,
+   151
+  ]
+ },
+ {
+  "name": "cust-barista",
+  "file": "assets/extracted/cust-barista.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.435,
+   0.65,
+   0.495,
+   0.8
+  ],
+  "size": [
+   149,
+   222
+  ]
+ },
+ {
+  "name": "cust-student",
+  "file": "assets/extracted/cust-student.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.505,
+   0.65,
+   0.595,
+   0.802
+  ],
+  "size": [
+   232,
+   214
+  ]
+ },
+ {
+  "name": "cust-reader",
+  "file": "assets/extracted/cust-reader.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.61,
+   0.655,
+   0.675,
+   0.802
+  ],
+  "size": [
+   175,
+   212
+  ]
+ },
+ {
+  "name": "cust-business",
+  "file": "assets/extracted/cust-business.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.44,
+   0.81,
+   0.5,
+   0.94
+  ],
+  "size": [
+   154,
+   196
+  ]
+ },
+ {
+  "name": "cust-hipster",
+  "file": "assets/extracted/cust-hipster.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.53,
+   0.81,
+   0.598,
+   0.94
+  ],
+  "size": [
+   174,
+   196
+  ]
+ },
+ {
+  "name": "cust-elder",
+  "file": "assets/extracted/cust-elder.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.618,
+   0.82,
+   0.672,
+   0.94
+  ],
+  "size": [
+   141,
+   181
+  ]
+ },
+ {
+  "name": "icon-coins",
+  "file": "assets/extracted/icon-coins.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.716,
+   0.638,
+   0.772,
+   0.714
+  ],
+  "size": [
+   135,
+   115
+  ]
+ },
+ {
+  "name": "icon-bean",
+  "file": "assets/extracted/icon-bean.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.78,
+   0.638,
+   0.818,
+   0.706
+  ],
+  "size": [
+   102,
+   103
+  ]
+ },
+ {
+  "name": "icon-beans3",
+  "file": "assets/extracted/icon-beans3.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.814,
+   0.65,
+   0.866,
+   0.708
+  ],
+  "size": [
+   139,
+   79
+  ]
+ },
+ {
+  "name": "icon-star1",
+  "file": "assets/extracted/icon-star1.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.87,
+   0.642,
+   0.901,
+   0.706
+  ],
+  "size": [
+   83,
+   72
+  ]
+ },
+ {
+  "name": "icon-star2",
+  "file": "assets/extracted/icon-star2.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.902,
+   0.642,
+   0.933,
+   0.706
+  ],
+  "size": [
+   83,
+   71
+  ]
+ },
+ {
+  "name": "icon-star3",
+  "file": "assets/extracted/icon-star3.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.934,
+   0.642,
+   0.964,
+   0.706
+  ],
+  "size": [
+   65,
+   71
+  ]
+ },
+ {
+  "name": "icon-patience-bar",
+  "file": "assets/extracted/icon-patience-bar.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.715,
+   0.716,
+   0.858,
+   0.78
+  ],
+  "size": [
+   366,
+   77
+  ]
+ },
+ {
+  "name": "icon-segment-bar",
+  "file": "assets/extracted/icon-segment-bar.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.86,
+   0.71,
+   0.962,
+   0.78
+  ],
+  "size": [
+   266,
+   80
+  ]
+ },
+ {
+  "name": "icon-medal",
+  "file": "assets/extracted/icon-medal.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.718,
+   0.855,
+   0.765,
+   0.94
+  ],
+  "size": [
+   100,
+   120
+  ]
+ },
+ {
+  "name": "icon-book",
+  "file": "assets/extracted/icon-book.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.785,
+   0.858,
+   0.848,
+   0.938
+  ],
+  "size": [
+   169,
+   115
+  ]
+ },
+ {
+  "name": "icon-hammer",
+  "file": "assets/extracted/icon-hammer.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.846,
+   0.858,
+   0.918,
+   0.94
+  ],
+  "size": [
+   162,
+   120
+  ]
+ },
+ {
+  "name": "icon-steam",
+  "file": "assets/extracted/icon-steam.png",
+  "source": "02-asset-kit.png",
+  "box": [
+   0.916,
+   0.86,
+   0.958,
+   0.938
+  ],
+  "size": [
+   95,
+   104
+  ]
+ },
+ {
+  "name": "icon-star-badge",
+  "file": "assets/extracted/icon-star-badge.png",
+  "source": "01-ui-kit.png",
+  "box": [
+   0.042,
+   0.232,
+   0.118,
+   0.33
+  ],
+  "size": [
+   205,
+   148
+  ]
+ },
+ {
+  "name": "icon-coin-dollar",
+  "file": "assets/extracted/icon-coin-dollar.png",
+  "source": "01-ui-kit.png",
+  "box": [
+   0.202,
+   0.238,
+   0.252,
+   0.32
+  ],
+  "size": [
+   108,
+   112
+  ]
+ },
+ {
+  "name": "pour-art",
+  "file": "assets/extracted/pour-art.png",
+  "source": "01-ui-kit.png",
+  "box": [
+   0.838,
+   0.248,
+   0.938,
+   0.422
+  ],
+  "size": [
+   269,
+   264
+  ]
+ },
+ {
+  "name": "table-tier1",
+  "file": "assets/extracted/table-tier1.png",
+  "source": "03-mechanics.png",
+  "box": [
+   0.442,
+   0.704,
+   0.488,
+   0.768
+  ],
+  "size": [
+   123,
+   94
+  ]
+ },
+ {
+  "name": "table-tier2",
+  "file": "assets/extracted/table-tier2.png",
+  "source": "03-mechanics.png",
+  "box": [
+   0.542,
+   0.7,
+   0.602,
+   0.768
+  ],
+  "size": [
+   162,
+   103
+  ]
+ }
+]

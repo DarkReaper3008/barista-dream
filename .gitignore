@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.gradle/
+**/build/
+local.properties
+*.apk
+release-apk/
+.DS_Store
+*.log
